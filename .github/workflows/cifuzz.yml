@@ -4,7 +4,7 @@ permissions: {}
 jobs:
   Fuzzing:
     if: false # Until go-fuzz project is updated to use v3 directory
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     permissions:
       security-events: write
     steps:
